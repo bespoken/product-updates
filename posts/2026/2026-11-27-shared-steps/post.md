@@ -38,7 +38,7 @@ Make an update once, and it automatically applies to every test case using that 
 
 Shared Steps support variables, allowing you to reuse the same conversation flow with different values across test cases.
 
-For example, instead of hardcoding a city name in a conversation, you can use a variable like `$[var.departure_city]` and assign different values in each test case.
+For example, instead of hardcoding a city name in a conversation, you can use a variable like `${var.departure_city}` and assign different values in each test case.
 
 You can also populate variables from a data table, making it easier to test multiple scenarios without duplicating the conversation flow.
 
